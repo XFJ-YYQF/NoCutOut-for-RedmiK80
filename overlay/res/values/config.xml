@@ -1,0 +1,4 @@
+<resources>
+  <string name="config_mainBuiltInDisplayCutout" translatable="false"></string>
+  <bool name="config_fillMainBuiltInDisplayCutout">false</bool>
+</resources>

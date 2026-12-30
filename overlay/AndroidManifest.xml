@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="me.sakurasnow.cutout">
+  <uses-sdk android:minSdkVersion="30" android:targetSdkVersion="35"/>
+  <overlay android:targetPackage="android" android:isStatic="true" android:priority="9999"/>
+  <application android:hasCode="false"/>
+</manifest>

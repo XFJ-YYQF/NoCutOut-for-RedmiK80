@@ -1,0 +1,6 @@
+id=k80_no_cutout
+name=K80 去除挖孔遮罩
+version=v1.2
+versionCode=3
+author=sakurasnow
+description=清空前摄挖孔区域并关闭黑色填充 (HyperOS 4)
